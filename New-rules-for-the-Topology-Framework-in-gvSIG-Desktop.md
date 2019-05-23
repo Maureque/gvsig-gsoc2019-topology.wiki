@@ -17,6 +17,7 @@
 * Author
 * License
 * Acknowledgments
+* References
 * Annexed
 * Test to validate skills
 
@@ -170,6 +171,9 @@ This project is licensed under the GPLv3 License. See the [LICENSE](LICENSE) fil
 
 * [gvSIG Association](http://www.gvsig.com/es)
 * [OSGeo](https://www.osgeo.org/)
+
+## References.
+
 
 ## Annexed.
 ## Test to validate skills.
