@@ -1,5 +1,3 @@
-# New rules for the Topology Framework in gvSIG Desktop - GSoC 2019
-
 ## Table of Contents
 * Proposal.
 * Brief Description.
