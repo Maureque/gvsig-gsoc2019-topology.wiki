@@ -7,34 +7,23 @@
 * Deliverables
 * Log of Pull Requests
 * Weekly Reports
-* Third Evaluation Period (July 22nd - August 18th)
-    - Week 12 (August 12th - August 18th)
-    - Week 11 (August 5th - August 11th)
-    - Week 10 (July 29th - August 4th)
-    - Week 9 (July 22nd - July 28th)
-* Second Evaluation Period (June 24th - July 21st)
-    - Week 8 (July 15th - July 21st)
-    - Week 7 (July 8th - July 14th)
-    - Week 6 (July 1st - July 7th)
-    - Week 5 (June 24th - June 30th)
-* First Evaluation Period (May 27th - June 23rd)
-    - Se
-    - Se
-
-    - Se
-
-    - Se
-
-    - Se
-
-    - Se
-*  
-* Week 4 (June 17th - June 23rd)
-* Week 3 (June 10th - June 16th)
-* Week 2 (June 2nd - June 9th)
-* Week 1 (May 27th - June 2nd)
-* Community Bonding Period (May 6th - May 27th)
-* Pre-Bonding Period (March 25th - April 9th)
+   * Third Evaluation Period (July 22nd - August 18th) 
+       - Week 12 (August 12th - August 18th)
+       - Week 11 (August 5th - August 11th)
+       - Week 10 (July 29th - August 4th)
+       - Week 9 (July 22nd - July 28th)
+   * Second Evaluation Period (June 24th - July 21st)
+       - Week 8 (July 15th - July 21st)
+       - Week 7 (July 8th - July 14th)
+       - Week 6 (July 1st - July 7th)
+       - Week 5 (June 24th - June 30th)
+   * First Evaluation Period (May 27th - June 23rd)
+       - Week 4 (June 17th - June 23rd)
+       - Week 3 (June 10th - June 16th)
+       - Week 2 (June 2nd - June 9th)
+       - Week 1 (May 27th - June 2nd)
+   * Community Bonding Period (May 6th - May 27th)
+   * Pre-Bonding Period (March 25th - April 9th)
 * References
 
 ## Proposal.
@@ -104,6 +93,8 @@ Community Bonding Period (May 6, 2019 - May 27, 2019)
 * Set up the development environment.
 * Interact with mentors, introduce myself to the community and actively get involved in the discussion.
 * Set up the wiki page to keep track of weekly progress.
+* Introduce myself and the project on OSGeo's SOC mailing list.
+* Improve in the creation of scripts
 
 Pre-Bonding Period  
 * Set up working environment, choose tools to be used in the project and set up repository.
