@@ -21,7 +21,7 @@
        - Week 2 (June 2nd - June 9th)
        - Week 1 (May 27th - June 2nd)
    * Community Bonding Period (May 6th - May 27th)
-   * Pre-Bonding Period (March 25th - April 9th)
+   * Pre-Bonding Period (April 9th - May 5th)
 * References
 
 ## Proposal.
@@ -54,54 +54,96 @@ Pull Request - Description - Date - Status
 
 ### Weekly Reports.
 
-Third Evaluation Period (July 22nd - August 18th)
+  * Third Evaluation Period (July 22nd - August 18th)
+    * Week 12 (August 12th - August 18th)  
+      - Make further changes in the code to improve the functionality.
+      - Improve existing documentation.
+      - Weekly reports.
+    * Week 11 (August 5th - August 11th)
+      - Topological rule: Must be covered by.
+      - Make further changes in the code to improve the functionality.
+      - Improve existing documentation.
+      - Weekly reports.
+    * Week 10 (July 29th - August 4th)
+      - Topological rule: Must not overlap with.
+      - Test, debug and improve the developed code.
+      - Generate documentation specially oriented to users without any programming knowledge. 
+      - Weekly reports.
+    * Week 9 (July 22nd - July 28th)
+      - Topological rule: Contains point.
+      - Topological rule: Contains one point.
+      - Test, debug and improve the developed code.
+      - Weekly reports.
 
-* Week 12 (August 12th - August 18th)
+    * July 22, 2019 (beginning)- July 26, 2019 (deadline).
+      - Submit evaluations.
 
-* Week 11 (August 5th - August 11th)
-  - Topological rule: Must be covered by.
-* Week 10 (July 29th - August 4th)
-  - Topological rule: Must not overlap with.
-* Week 9 (July 22nd - July 28th)
-  - Topological rule: Contains point.
-  - Topological rule: Contains one point.
-Second Evaluation Period (June 24th - July 21st)
+  * Second Evaluation Period (June 24th - July 21st).
+    * Week 8 (July 15th - July 21st)
+      - Topological rule: - Must not have gaps.
+      - Test and debug the developed code.
+      - Test and document existing code more thoroughly.
+      - Weekly reports.
+    * Week 7 (July 8th - July 14th)
+      - Topological rule: - Must not overlap (Must not overlap polygon).
+      - Optimize algorithms.
+      - Test and debug the developed code.
+      - Test and document existing code more thoroughly.
+      - Weekly reports.
+    * Week 6 (July 1st - July 7th)
+      - Topological rule: Must be covered by boundary of.
+      - Optimize algorithms.
+      - Weekly reports.
+    * Week 5 (June 24th - June 30th)
+      - Topological rule: Must be properly inside polygons (PointMustBeProperlyInsidePolygonRule)
 
-* Week 8 (July 15th - July 21st)
-  - Topological rule: - Must not have gaps.
-* Week 7 (July 8th - July 14th)
-  - Topological rule: - Must not overlap (Must not overlap polygon).
-* Week 6 (July 1st - July 7th)
-  - Topological rule: Must be covered by boundary of.
-* Week 5 (June 24th - June 30th)
-  - Topological rule: Must be properly inside polygons (PointMustBeProperlyInsidePolygonRule)
+    * June 24, 2019 (beginning)- June 28, 2019 (deadline)
+      - Submit evaluations.
 
-First Evaluation Period (May 27th - June 23rd)
+  * First Evaluation Period (May 27th - June 23rd)
+    * Week 4 (June 17th - June 23rd)
+      - Topological rule: Must be covered by endpoint of.
+      - Topological rule: Points must be covered by line.
+      - Test and document existing code more thoroughly.
+      - Weekly reports.
+    * Week 3 (June 10th - June 16th)
+      - Topological rule: Must be disjoint.
+      - Test and debug the developed code. 
+      - Test and document existing code more thoroughly.
+      - Weekly reports.
+    * Week 2 (June 2nd - June 9th)
+      - Topological rule: Must be coincident with.
+      - Test and debug the developed code. 
+      - Weekly reports.
+    * Week 1 (May 27th - June 2nd)
+      - Topological rule: Must be coincident with.
+      - Define all the required, all the corresponding Classes and Objects.
+      - Define the interactions with the database.
+      - Weekly reports.
 
-* Week 4 (June 17th - June 23rd)
-  - Topological rule: Must be covered by endpoint of.
-  - Topological rule: Points must be covered by line.
-* Week 3 (June 10th - June 16th)
-  - Topological rule: Must be disjoint.
-* Week 2 (June 2nd - June 9th)
-  - Topological rule: Must be coincident with.
-* Week 1 (May 27th - June 2nd)
-  - Topological rule: Must be coincident with.
+  * Community Bonding Period (May 6th - May 27th)
+    * Familiarize more deeply with the code, with the mentors of the project and with the documentation.
+    * Study the Topology Framework API.
+    * Study the algorithm for a correct implementation according to the established rules.
+    * Set up the development environment.
+    * Interact with mentors, introduce myself to the community and actively get involved in the discussion.
+    * Set up the wiki page to keep track of weekly progress.
+    * Introduce myself and the project on OSGeo's SOC mailing list.
+    * Improve in the creation of scripts
 
-Community Bonding Period (May 6, 2019 - May 27, 2019)
-* Familiarize more deeply with the code, with the mentors of the project and with the documentation.
-* Study the Topology Framework API.
-* Study the algorithm for a correct implementation according to the established rules.
-* Set up the development environment.
-* Interact with mentors, introduce myself to the community and actively get involved in the discussion.
-* Set up the wiki page to keep track of weekly progress.
-* Introduce myself and the project on OSGeo's SOC mailing list.
-* Improve in the creation of scripts
-
-Pre-Bonding Period  
-* Set up working environment, choose tools to be used in the project and set up repository.
-* Familiarize more deeply with the community.
-* Review and learn as much as possible about Python, Jython and Java.
-* Test the topology plugin and study the code of some rules that are already made.
+  * Pre-Bonding Period (April 9th - May 5th)
+    * Set up working environment, choose tools to be used in the project and set up repository.
+    * Familiarize more deeply with the community.
+    * Review and learn as much as possible about Python, Jython and Java.
+    * Test the topology plugin and study the code of some rules that are already made.
 
 ## References.
+* Colombana, Carlos. ''5th gvSIG Uruguay Conference. Material of the lecture and workshop "Scripting: Exprimiendo / Extendiendo gvSIG"'', 2018. [online]. Available: http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?
+* Google Summer of Code. ''Resources''. [online]. Available: https://developers.google.com/open-source/gsoc/videos#ive_been_accepted_what_now
+* gvSIG Association. ''Documentación de Scripting en gvSIG 2.4''. [online]. Available: http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html
+* gvSIG Association. Carrera, Mario. ''gvsig desktop scripting GeometriesTo2D''. [online]. Available: https://github.com/gvSIGAssociation/gvsig-desktop-scripting-GeometriesTo2D/blob/1a72ccb9ac00fb749217608bf29fdc26503cdc0c/geometriesTo2D.py
+* gvSIG Association. Martínez, Oscar. ''gvsig desktop scripting SetZFromRaster''. [online]. Available: https://github.com/gvSIGAssociation/gvsig-desktop-scripting-SetZFromRaster/blob/f7f4af4803e4c8cf0ded65f771f97a759314e12f/setZFromRaster.py
+* gvSIG Association. ''MOOC course - Introduction to Scripting in gvSIG 2.1'', 2014. [online]. Available: https://blog.gvsig.org/2014/10/30/curso-introduccion-a-scripting-en-gvsig-2-1-en-espanol-gratuito/
+* gvSIG blog. ''Camino a gvSIG 2.5: Topología'', 2019. [online]. Available: https://blog.gvsig.org/2019/02/12/camino-a-gvsig-2-5-topologia/
+* gvSIG blog. ''Towards gvSIG 2.5: Topology'', 2019. [online]. Available: https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/
+* gvsig projects. [online]. Available: http://devel.gvsig.org/svn/gvsig-projects-pool/org.gvsig.topology/trunk/org.gvsig.topology/org.gvsig.topology.lib/org.gvsig.topology.lib.impl/src/main/java/org/gvsig/topology/rule/
