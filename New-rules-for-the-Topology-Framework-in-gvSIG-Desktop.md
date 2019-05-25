@@ -81,8 +81,8 @@ Pull Request - Description - Date - Status
       - Test, debug and improve the developed code.
       - Weekly reports.
 
-    * July 22, 2019 (beginning)- July 26, 2019 (deadline).
-      - Submit evaluations.
+  * July 22, 2019 (beginning)- July 26, 2019 (deadline).
+    * Submit evaluations.
 
   * Second Evaluation Period (June 24th - July 21st).
     * Week 8 (July 15th - July 21st)
@@ -103,8 +103,8 @@ Pull Request - Description - Date - Status
     * Week 5 (June 24th - June 30th)
       - Topological rule: Must be properly inside polygons (PointMustBeProperlyInsidePolygonRule)
 
-    * June 24, 2019 (beginning)- June 28, 2019 (deadline)
-      - Submit evaluations.
+  * June 24, 2019 (beginning)- June 28, 2019 (deadline)
+    * Submit evaluations.
 
   * First Evaluation Period (May 27th - June 23rd)
     * Week 4 (June 17th - June 23rd)
