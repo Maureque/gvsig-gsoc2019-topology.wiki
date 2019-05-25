@@ -31,7 +31,7 @@
 
 
 ## Proposal.
-* Project Title: New rules for the Topology Framework in gvSIG Desktop.
+* Project Title: *New rules for the Topology Framework in gvSIG Desktop*.
 * Student: Mauro Carlevaro.
 * Mentors: Óscar Martínez, Mario Carrera Rodriguez, Alfred de Jager and Francisco Peñarrubia.
 * Repository: [Link to GitHub repository](https://github.com/Maureque/gvsig-gsoc2019-topology)
