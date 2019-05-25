@@ -2,9 +2,9 @@
 * Proposal.
 * Brief Description.
 * State of the Project Before GSoC.
-* Deliverables
-* Log of Pull Requests
-* Weekly Reports
+* Deliverables.
+* Log of Pull Requests.
+* Schedule.
    * Third Evaluation Period (July 22nd - August 18th) 
        - Week 12 (August 12th - August 18th)
        - Week 11 (August 5th - August 11th)
@@ -22,7 +22,8 @@
        - Week 1 (May 27th - June 2nd)
    * Community Bonding Period (May 6th - May 27th)
    * Pre-Bonding Period (April 9th - May 5th)
-* References
+* Weekly Reports.
+* References.
 
 ## Proposal.
 
@@ -52,7 +53,7 @@ Each implemented function will include relevant documentation and tests.
 ### Log of Pull Requests
 Pull Request - Description - Date - Status
 
-### Weekly Reports.
+### Schedule.
 
   * Third Evaluation Period (July 22nd - August 18th)
     * Week 12 (August 12th - August 18th)  
@@ -136,6 +137,9 @@ Pull Request - Description - Date - Status
     * Familiarize more deeply with the community.
     * Review and learn as much as possible about Python, Jython and Java.
     * Test the topology plugin and study the code of some rules that are already made.
+
+## Weekly Reports.
+Section for listing the links to the weekly reports, the first report will be the one due at the end of the community bonding period.
 
 ## References.
 * Colombana, Carlos. ''5th gvSIG Uruguay Conference. Material of the lecture and workshop "Scripting: Exprimiendo / Extendiendo gvSIG"'', 2018. [online]. Available: http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?
