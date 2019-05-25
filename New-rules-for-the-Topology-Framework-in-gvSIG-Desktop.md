@@ -24,6 +24,11 @@
    * Pre-Bonding Period (April 9th - May 5th)
 * Weekly Reports.
 * References.
+* Student's Biography.
+   - Computing experience
+   - GIS experience as a user
+   - GIS programming
+
 
 ## Proposal.
 
@@ -50,7 +55,7 @@ A new set of topology rules for vector datasets validation/fixing, that will imp
 
 Each implemented function will include relevant documentation and tests.
 
-### Log of Pull Requests
+### Log of Pull Requests.
 Pull Request - Description - Date - Status
 
 ### Schedule.
@@ -142,12 +147,30 @@ Pull Request - Description - Date - Status
 Section for listing the links to the weekly reports, the first report will be the one due at the end of the community bonding period.
 
 ## References.
-* Colombana, Carlos. ''5th gvSIG Uruguay Conference. Material of the lecture and workshop "Scripting: Exprimiendo / Extendiendo gvSIG"'', 2018. [online]. Available: http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?
 * Google Summer of Code. ''Resources''. [online]. Available: https://developers.google.com/open-source/gsoc/videos#ive_been_accepted_what_now
 * gvSIG Association. ''Documentación de Scripting en gvSIG 2.4''. [online]. Available: http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html
 * gvSIG Association. Carrera, Mario. ''gvsig desktop scripting GeometriesTo2D''. [online]. Available: https://github.com/gvSIGAssociation/gvsig-desktop-scripting-GeometriesTo2D/blob/1a72ccb9ac00fb749217608bf29fdc26503cdc0c/geometriesTo2D.py
 * gvSIG Association. Martínez, Oscar. ''gvsig desktop scripting SetZFromRaster''. [online]. Available: https://github.com/gvSIGAssociation/gvsig-desktop-scripting-SetZFromRaster/blob/f7f4af4803e4c8cf0ded65f771f97a759314e12f/setZFromRaster.py
-* gvSIG Association. ''MOOC course - Introduction to Scripting in gvSIG 2.1'', 2014. [online]. Available: https://blog.gvsig.org/2014/10/30/curso-introduccion-a-scripting-en-gvsig-2-1-en-espanol-gratuito/
 * gvSIG blog. ''Camino a gvSIG 2.5: Topología'', 2019. [online]. Available: https://blog.gvsig.org/2019/02/12/camino-a-gvsig-2-5-topologia/
 * gvSIG blog. ''Towards gvSIG 2.5: Topology'', 2019. [online]. Available: https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/
 * gvsig projects. [online]. Available: http://devel.gvsig.org/svn/gvsig-projects-pool/org.gvsig.topology/trunk/org.gvsig.topology/org.gvsig.topology.lib/org.gvsig.topology.lib.impl/src/main/java/org/gvsig/topology/rule/
+
+## Student's Biography 
+
+* Country: Uruguay
+
+* School and Degree.
+    * Technological University (UTEC, Fray Bentos, Uruguay), Student of Bachelor of IT (2019-2022).
+    * University of Engineering (ORT, Montevideo, Uruguay), Programmer Analyst (2014-2018).
+    * University of Engineering (UdelaR, Montevideo, Uruguay), Cartographic Technician (2013-2016).
+
+* Computing experience:
+I have been working as a web developer and implementing geographic information systems. The technologies that i work with daily are: Java, Python, MySQL, PostgreSQL/PostGIS, Apache Tomcat and GeoServer.
+
+* GIS experience as a user: 
+I have experience using gvSIG and QGIS. Thematic cartography course (Uruguay edition), dictated by The National Geographic Institute and the National Geographic Information Center of Spain. 40 hours duration.
+Participation in the webinar “gvSIG applied to wildlife and protected natural spaces", on October 14, 2014, made by MundoGEO and Asociación gvSIG, with 60 minutes duration. 
+
+* GIS programming:
+    * Colombana, Carlos. ''5th gvSIG Uruguay Conference. Material of the lecture and workshop "Scripting: Exprimiendo / Extendiendo gvSIG"'', 2018. [online]. Available: http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?
+    * gvSIG Association. ''MOOC course - Introduction to Scripting in gvSIG 2.1'', 2014. [online]. Available: https://blog.gvsig.org/2014/10/30/curso-introduccion-a-scripting-en-gvsig-2-1-en-espanol-gratuito/
