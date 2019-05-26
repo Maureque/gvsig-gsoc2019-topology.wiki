@@ -20,16 +20,15 @@ We have been doing the following tasks:
    * https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2019Flyer.pdf
    * https://groups.google.com/forum/#!forum/google-summer-of-code-announce
    * https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
-   * https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students#What_to_expect_after_application
+   * [Google Summer of Code Recommendations for Students](https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students#What_to_expect_after_application)
+
 * Interact with mentors, introduce myself to the community and actively get involved.
 * Familiarize more deeply with the code, with the mentors, with the developer manuals, learning advanced aspects of gvSIG code and scripting with Jython and with the documentation, like:
    * Scripting gvSIG 2.4. Link: http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html
    * Jython user guide. Link: https://wiki.python.org/jython/UserGuide
-   * 5th gvSIG Uruguay Conference. Material of the lecture and workshop of the workshop "Scripting: Exprimiendo / Extendiendo gvSIG" by Carlos Colombana. Link: http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig? 
-* Set up the wiki page to keep track of weekly progress and request account to get access to the OSGeo wiki page. Link: https://wiki.osgeo.org/wiki/Special:RequestAccount
-OSGeo wiki: 
-https://wiki.osgeo.org/wiki/New_rules_for_the_Topology_Framework_in_gvSIG_Desktop
-* In order to keep the code and all the information related to the project together is that we decided, in addition to the OSGeo wiki, also keep the wiki on GitHub. GitHub wiki: https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/New-rules-for-the-Topology-Framework-in-gvSIG-Desktop
+   * 5th gvSIG Uruguay Conference. Material of the lecture and workshop of the workshop "Scripting: Exprimiendo / Extendiendo gvSIG" by Carlos Colombana. Link: [5as J. gvSIG Uruguay: Taller 2: Scripting: Exprimiendo / Extendiendo gvSIG](http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?)
+* Set up the wiki page to keep track of weekly progress and request account to get access to the OSGeo wiki page. [OSGeo wiki link.](https://wiki.osgeo.org/wiki/New_rules_for_the_Topology_Framework_in_gvSIG_Desktop)
+* In order to keep the code and all the information related to the project together is that we decided, in addition to the OSGeo wiki, also keep the wiki on GitHub. [GitHub wiki link.](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/New-rules-for-the-Topology-Framework-in-gvSIG-Desktop)
 * Set up the repository of the project. GitHub repository: https://github.com/Maureque/gvsig-gsoc2019-topology
 * Redefine with more detailed weekly milestones of the project.
 * The 3 evaluation periods were added to the timeline and the description of the details was also improved.
