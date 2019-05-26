@@ -24,7 +24,7 @@ We have been doing the following tasks:
 
 * Interact with mentors, introduce myself to the community and actively get involved.
 * Familiarize more deeply with the code, with the mentors, with the developer manuals, learning advanced aspects of gvSIG code and scripting with Jython and with the documentation, like:
-   * Scripting gvSIG 2.4. Link: http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html
+   * Scripting gvSIG 2.4. Link: [Documentación de Scripting en gvSIG 2.4.](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
    * Jython user guide. Link: https://wiki.python.org/jython/UserGuide
    * 5th gvSIG Uruguay Conference. Material of the lecture and workshop of the workshop "Scripting: Exprimiendo / Extendiendo gvSIG" by Carlos Colombana. Link: [5as J. gvSIG Uruguay: Taller 2: Scripting: Exprimiendo / Extendiendo gvSIG](http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?)
 * Set up the wiki page to keep track of weekly progress and request account to get access to the OSGeo wiki page. [OSGeo wiki link.](https://wiki.osgeo.org/wiki/New_rules_for_the_Topology_Framework_in_gvSIG_Desktop)
@@ -33,8 +33,8 @@ We have been doing the following tasks:
 * Redefine with more detailed weekly milestones of the project.
 * The 3 evaluation periods were added to the timeline and the description of the details was also improved.
 * Reading and study on topological rules. Link: 
-   * http://desktop.arcgis.com/es/arcmap/10.3/manage-data/editing-topology/geodatabase-topology-rules-and-topology-error-fixes.htm
-   * http://webhelp.esri.com/arcgisdesktop/9.3/index.cfm?TopicName=Topology%20rules
+   * [Reglas topológicas de las geodatabases y soluciones a los errores de topología.](http://desktop.arcgis.com/es/arcmap/10.3/manage-data/editing-topology/geodatabase-topology-rules-and-topology-error-fixes.htm)
+   * [Topology rules.](http://webhelp.esri.com/arcgisdesktop/9.3/index.cfm?TopicName=Topology%20rules)
 * See and become familiar with the main use of the topological framework, link: https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/
 * Coordinate how to advance in the project , organizing work with mentors and another student, Héctor Tundidor, because we will have to work closely because both projects will be developing around the same framework. 
 * I've also been studying about scripting in gvsig to improve my knowledge and be able to develop faster and become more familiar with the code, the topology diagram and the documentation. Furthermore I've been looking at the code of some of the rules already made and exploring geometries and use cases, such as those listed at:
