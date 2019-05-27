@@ -146,9 +146,9 @@ Each implemented function will include relevant documentation and tests.
       - Improve existing documentation.
       - Weekly reports.
 ####  August 19th (beginning)- August 26th (deadline).
-      - Submit Final work product and evaluations
+      - Submit Final work product and evaluations.
 
-# Log of Pull Requests
+## Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
 |---|---|---|---|
 
