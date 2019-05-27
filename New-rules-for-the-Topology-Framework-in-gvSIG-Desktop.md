@@ -1,33 +1,33 @@
 ## Table of Contents
-* Proposal.
-* Brief Description.
-* State of the Project Before GSoC.
-* Deliverables.
-* Log of Pull Requests.
-* Schedule.
-   * Third Evaluation Period (July 22nd - August 18th) 
-       - Week 12 (August 12th - August 18th)
-       - Week 11 (August 5th - August 11th)
-       - Week 10 (July 29th - August 4th)
-       - Week 9 (July 22nd - July 28th)
-   * Second Evaluation Period (June 24th - July 21st)
-       - Week 8 (July 15th - July 21st)
-       - Week 7 (July 8th - July 14th)
-       - Week 6 (July 1st - July 7th)
-       - Week 5 (June 24th - June 30th)
-   * First Evaluation Period (May 27th - June 23rd)
-       - Week 4 (June 17th - June 23rd)
-       - Week 3 (June 10th - June 16th)
-       - Week 2 (June 2nd - June 9th)
-       - Week 1 (May 27th - June 2nd)
-   * Community Bonding Period (May 6th - May 27th)
-   * Pre-Bonding Period (April 9th - May 5th)
-* Weekly Reports.
-* References.
-* Student's Biography.
-   - Computing experience
-   - GIS experience as a user
-   - GIS programming
+* [Proposal](#proposal)
+* [Brief Description](#brief-description)
+* [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+* [Deliverables](#deliverables)
+* [Timeline](#timeline)
+   * [Pre-Bonding Period (March 25th - April 9th)](#pre-bonding-period-march-25th---april-9th)
+   * [Community Bonding Period (May 6th - May 27th)](#community-bonding-period-may-6th---may-27th)
+   * [First Evaluation Period (May 27th - June 23rd)](#first-evaluation-period-may-27th---june-23rd)
+      * [Week 1 (May 27th - June 2nd)](#week-1-may-27th---june-2nd)
+      * [Week 2 (June 3rd - June 9th)](#week-2-june-3rd---june-9th)
+      * [Week 3 (June 10th - June 16th)](#week-3-june-10th---june-16th)
+      * [Week 4 (June 17th - June 23rd)](#week-4-june-17th---june-23rd)
+   * [Second Evaluation Period (June 24th - July 21st)](#second-evaluation-period-june-24th---july-21st)
+      * [Week 5 (June 24th - June 30th)](#week-5-june-24th---june-30th)
+      * [Week 6 (July 1st - July 7th)](#week-6-july-1st---july-7th)
+      * [Week 7 (July 8th - July 14th)](#week-7-july-8th---july-14th)
+      * [Week 8 (July 15th - July 21st)](#week-8-july-15th---july-21st)
+   * [Third Evaluation Period (July 22nd - August 18th)](#third-evaluation-period-july-22nd---august-18th)
+      * [Week 9 (July 22nd - July 28th)](#week-9-july-22nd---july-28th)
+      * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
+      * [Week 11 (August 5th - August 11th)](#week-11-august-5th---august-11th)
+      * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)     
+* [Log of Pull Requests](#log-of-pull-requests)
+* [Weekly Reports](#weekly-reports)
+* [References](#references)
+* [Student Information](#student-information)
+   - [Computing experience](#computing-experience)
+   - [GIS experience as a user](#gis-experience-as-a-user)
+   - [GIS programming](#gis-programming)
 
 
 ## Proposal.
@@ -59,98 +59,95 @@ A new set of topology rules for vector datasets validation/fixing, that will imp
 
 Each implemented function will include relevant documentation and tests.
 
-### Log of Pull Requests.
-Pull Request - Description - Date - Status
+### Timeline.
 
-### Schedule.
+* ### Pre-Bonding Period (March 25th - April 9th)
+  - Set up working environment, choose tools to be used in the project and set up repository.
+  - Familiarize more deeply with the community.
+  - Review and learn as much as possible about Python, Jython and Java.
+  - Test the topology plugin and study the code of some rules that are already made.
 
-  * Third Evaluation Period (July 22nd - August 18th)
-    * Week 12 (August 12th - August 18th)  
-      - Make further changes in the code to improve the functionality.
-      - Improve existing documentation.
-      - Weekly reports.
-    * Week 11 (August 5th - August 11th)
-      - Topological rule: Must be covered by.
-      - Make further changes in the code to improve the functionality.
-      - Improve existing documentation.
-      - Weekly reports.
-    * Week 10 (July 29th - August 4th)
-      - Topological rule: Must not overlap with.
-      - Test, debug and improve the developed code.
-      - Generate documentation specially oriented to users without any programming knowledge. 
-      - Weekly reports.
-    * Week 9 (July 22nd - July 28th)
-      - Topological rule: Contains point.
-      - Topological rule: Contains one point.
-      - Test, debug and improve the developed code.
-      - Weekly reports.
+* ### Community Bonding Period (May 6th - May 27th)
+  - Familiarize more deeply with the code, with the mentors of the project and with the documentation.
+  - Study the Topology Framework API.
+  - Study the algorithm for a correct implementation according to the established rules.
+  - Set up the development environment.
+  - Interact with mentors, introduce myself to the community and actively get involved in the discussion.
+  - Set up the wiki page to keep track of weekly progress.
+  - Introduce myself and the project on OSGeo's SOC mailing list.
+  - Improve in the creation of scripts
 
-  * July 22, 2019 (beginning)- July 26, 2019 (deadline).
-    * Submit evaluations.
-
-  * Second Evaluation Period (June 24th - July 21st).
-    * Week 8 (July 15th - July 21st)
-      - Topological rule: - Must not have gaps.
-      - Test and debug the developed code.
+* ### First Evaluation Period (May 27th - June 23rd)
+#### Week 1 (May 27th - June 2nd)
+      - Topological rule: Must be coincident with.
+      - Define all the required, all the corresponding Classes and Objects.
+      - Define the interactions with the database.
+      - Weekly reports.
+#### Week 2 (June 3rd - June 9th)
+      - Topological rule: Must be coincident with.
+      - Test and debug the developed code. 
+      - Weekly reports.
+#### Week 3 (June 10th - June 16th)
+      - Topological rule: Must be disjoint.
+      - Test and debug the developed code. 
+      - Test and document existing code more thoroughly.
+      - Weekly reports.   
+#### Week 4 (June 17th - June 23rd)
+      - Topological rule: Must be covered by endpoint of.
+      - Topological rule: Points must be covered by line.
       - Test and document existing code more thoroughly.
       - Weekly reports.
-    * Week 7 (July 8th - July 14th)
+    
+* ### Second Evaluation Period (June 24th - July 21st).
+#### Week 5 (June 24th - June 30th)
+      - Topological rule: Must be properly inside polygons 
+#### Week 6 (July 1st - July 7th)
+      - Topological rule: Must be covered by boundary of.
+      - Optimize algorithms.
+      - Weekly reports.(PointMustBeProperlyInsidePolygonRule)
+#### Week 7 (July 8th - July 14th)
       - Topological rule: - Must not overlap (Must not overlap polygon).
       - Optimize algorithms.
       - Test and debug the developed code.
       - Test and document existing code more thoroughly.
       - Weekly reports.
-    * Week 6 (July 1st - July 7th)
-      - Topological rule: Must be covered by boundary of.
-      - Optimize algorithms.
-      - Weekly reports.
-    * Week 5 (June 24th - June 30th)
-      - Topological rule: Must be properly inside polygons (PointMustBeProperlyInsidePolygonRule)
-
-  * June 24, 2019 (beginning)- June 28, 2019 (deadline)
-    * Submit evaluations.
-
-  * First Evaluation Period (May 27th - June 23rd)
-    * Week 4 (June 17th - June 23rd)
-      - Topological rule: Must be covered by endpoint of.
-      - Topological rule: Points must be covered by line.
+#### Week 8 (July 15th - July 21st)
+      - Topological rule: - Must not have gaps.
+      - Test and debug the developed code.
       - Test and document existing code more thoroughly.
       - Weekly reports.
-    * Week 3 (June 10th - June 16th)
-      - Topological rule: Must be disjoint.
-      - Test and debug the developed code. 
-      - Test and document existing code more thoroughly.
+
+* ### Third Evaluation Period (July 22nd - August 18th)
+#### Week 9 (July 22nd - July 28th)
+      - Topological rule: Contains point.
+      - Topological rule: Contains one point.
+      - Test, debug and improve the developed code.
       - Weekly reports.
-    * Week 2 (June 2nd - June 9th)
-      - Topological rule: Must be coincident with.
-      - Test and debug the developed code. 
-      - Weekly reports.
-    * Week 1 (May 27th - June 2nd)
-      - Topological rule: Must be coincident with.
-      - Define all the required, all the corresponding Classes and Objects.
-      - Define the interactions with the database.
+#### Week 10 (July 29th - August 4th)
+      
+      - Topological rule: Must not overlap with.    
+      - Test, debug and improve the developed code.
+      - Generate documentation specially oriented to users without any programming knowledge.    
       - Weekly reports.
 
-  * Community Bonding Period (May 6th - May 27th)
-    * Familiarize more deeply with the code, with the mentors of the project and with the documentation.
-    * Study the Topology Framework API.
-    * Study the algorithm for a correct implementation according to the established rules.
-    * Set up the development environment.
-    * Interact with mentors, introduce myself to the community and actively get involved in the discussion.
-    * Set up the wiki page to keep track of weekly progress.
-    * Introduce myself and the project on OSGeo's SOC mailing list.
-    * Improve in the creation of scripts
+#### Week 11 (August 5th - August 11th)
+      - Topological rule: Must be covered by.
+      - Make further changes in the code to improve the functionality.
+      - Improve existing documentation.
+      - Weekly reports.    
+####  Week 12 (August 12th - August 18th)  
+      - Make further changes in the code to improve the functionality.
+      - Improve existing documentation.
+      - Weekly reports.
 
-  * Pre-Bonding Period (April 9th - May 5th)
-    * Set up working environment, choose tools to be used in the project and set up repository.
-    * Familiarize more deeply with the community.
-    * Review and learn as much as possible about Python, Jython and Java.
-    * Test the topology plugin and study the code of some rules that are already made.
+# Log of Pull Requests
+| Pull Request  |  Description | Date  | Status  |
+|---|---|---|---|
 
 ## Weekly Reports.
 Section for listing the links to the weekly reports.
     
-* [REPORT. BONDING PERIOD (May 6th – May 27th ).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period)
+* [COMMUNITY BONDING PERIOD (May 6th – May 27th ).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period)
 
 ## References.
 * Google Summer of Code. *Resources*. [online]. Available: https://developers.google.com/open-source/gsoc/videos#ive_been_accepted_what_now
@@ -161,7 +158,7 @@ Section for listing the links to the weekly reports.
 * gvSIG blog. *Towards gvSIG 2.5: Topology*, 2019. [online]. Available: https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/
 * gvsig projects. [online]. Available: http://devel.gvsig.org/svn/gvsig-projects-pool/org.gvsig.topology/trunk/org.gvsig.topology/org.gvsig.topology.lib/org.gvsig.topology.lib.impl/src/main/java/org/gvsig/topology/rule/
 
-## Student's Biography 
+## Student Information
 
 * Country: Uruguay
 
@@ -170,13 +167,13 @@ Section for listing the links to the weekly reports.
     * University of Engineering (ORT, Montevideo, Uruguay), Programmer Analyst (2014-2018).
     * University of Engineering (UdelaR, Montevideo, Uruguay), Cartographic Technician (2013-2016).
 
-* Computing experience:
+* #### Computing experience:
 I have been working as a web developer and implementing geographic information systems. The technologies that i work with daily are: Java, Python, MySQL, PostgreSQL/PostGIS, Apache Tomcat and GeoServer.
 
-* GIS experience as a user: 
+* #### GIS experience as a user: 
 I have experience using gvSIG and QGIS. Thematic cartography course (Uruguay edition), dictated by The National Geographic Institute and the National Geographic Information Center of Spain. 40 hours duration.
 Participation in the webinar *gvSIG applied to wildlife and protected natural spaces*, on October 14, 2014, made by MundoGEO and Asociación gvSIG, with 60 minutes duration. 
 
-* GIS programming:
+* #### GIS programming:
     * Colombana, Carlos. *5th gvSIG Uruguay Conference. Material of the lecture and workshop "Scripting: Exprimiendo / Extendiendo gvSIG"*, 2018. [online]. Available: http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?
     * gvSIG Association. *MOOC course - Introduction to Scripting in gvSIG 2.1*, 2014. [online]. Available: https://blog.gvsig.org/2014/10/30/curso-introduccion-a-scripting-en-gvsig-2-1-en-espanol-gratuito/
