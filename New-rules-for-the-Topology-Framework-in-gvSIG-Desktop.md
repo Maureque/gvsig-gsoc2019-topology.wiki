@@ -16,7 +16,6 @@
       * [Week 6 (July 1st - July 7th)](#week-6-july-1st---july-7th)
       * [Week 7 (July 8th - July 14th)](#week-7-july-8th---july-14th)
       * [Week 8 (July 15th - July 21st)](#week-8-july-15th---july-21st)
-      * Submit Phase 2 evaluations
    * [Third Evaluation Period (July 22nd - August 18th)](#third-evaluation-period-july-22nd---august-18th)
       * [Week 9 (July 22nd - July 28th)](#week-9-july-22nd---july-28th)
       * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
