@@ -16,6 +16,7 @@
       * [Week 6 (July 1st - July 7th)](#week-6-july-1st---july-7th)
       * [Week 7 (July 8th - July 14th)](#week-7-july-8th---july-14th)
       * [Week 8 (July 15th - July 21st)](#week-8-july-15th---july-21st)
+      * Submit Phase 2 evaluations
    * [Third Evaluation Period (July 22nd - August 18th)](#third-evaluation-period-july-22nd---august-18th)
       * [Week 9 (July 22nd - July 28th)](#week-9-july-22nd---july-28th)
       * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
@@ -60,7 +61,7 @@ A new set of topology rules for vector datasets validation/fixing, that will imp
 Each implemented function will include relevant documentation and tests.
 
 ### Timeline.
-
+### *Pre Coding Period*.
 * ### Pre-Bonding Period (March 25th - April 9th)
   - Set up working environment, choose tools to be used in the project and set up repository.
   - Familiarize more deeply with the community.
@@ -76,7 +77,7 @@ Each implemented function will include relevant documentation and tests.
   - Set up the wiki page to keep track of weekly progress.
   - Introduce myself and the project on OSGeo's SOC mailing list.
   - Improve in the creation of scripts
-
+### *Coding Period*.
 * ### First Evaluation Period (May 27th - June 23rd)
 #### Week 1 (May 27th - June 2nd)
       - Topological rule: Must be coincident with.
@@ -98,6 +99,9 @@ Each implemented function will include relevant documentation and tests.
       - Test and document existing code more thoroughly.
       - Weekly reports.
     
+#### June 24th (beginning)- June 28th (deadline).
+      - Submit Evaluations.
+
 * ### Second Evaluation Period (June 24th - July 21st).
 #### Week 5 (June 24th - June 30th)
       - Topological rule: Must be properly inside polygons 
@@ -116,6 +120,9 @@ Each implemented function will include relevant documentation and tests.
       - Test and debug the developed code.
       - Test and document existing code more thoroughly.
       - Weekly reports.
+
+#### July 22nd (beginning)- July 26th (deadline).
+      - Submit Evaluations.
 
 * ### Third Evaluation Period (July 22nd - August 18th)
 #### Week 9 (July 22nd - July 28th)
@@ -139,6 +146,8 @@ Each implemented function will include relevant documentation and tests.
       - Make further changes in the code to improve the functionality.
       - Improve existing documentation.
       - Weekly reports.
+####  August 19th (beginning)- August 26th (deadline).
+      - Submit Final work product and evaluations
 
 # Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
