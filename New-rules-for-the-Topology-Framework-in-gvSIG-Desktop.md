@@ -155,7 +155,7 @@ Each implemented function will include relevant documentation and tests.
 ## Weekly Reports.
 Section for listing the links to the weekly reports.
     
-* [COMMUNITY BONDING PERIOD (May 6th – May 27th ).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period)
+* [COMMUNITY BONDING PERIOD (May 6th – May 27th).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period)
 
 ## References.
 * Google Summer of Code. *Resources*. [online]. Available: https://developers.google.com/open-source/gsoc/videos#ive_been_accepted_what_now
