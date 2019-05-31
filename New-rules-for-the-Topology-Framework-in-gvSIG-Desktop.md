@@ -2,6 +2,7 @@
 * [Proposal](#proposal)
 * [Brief Description](#brief-description)
 * [State of the Project Before GSoC](#state-of-the-project-before-gsoc)
+* [The addition that the project bring to the software](#The-addition-that-the-project-bring-to-the-software)
 * [Deliverables](#deliverables)
 * [Timeline](#timeline)
    * [Pre-Bonding Period (March 25th - April 9th)](#pre-bonding-period-march-25th---april-9th)
@@ -21,7 +22,6 @@
       * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
       * [Week 11 (August 5th - August 11th)](#week-11-august-5th---august-11th)
       * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)  
-* [Developed Rules](#developed-rules)   
 * [Log of Pull Requests](#log-of-pull-requests)
 * [Weekly Reports](#weekly-reports)
 * [References](#references)
@@ -42,6 +42,9 @@
 
 ### State of the Project Before GSoC.
  Only a few topology rules have been implemented until now, the most of them are still pending to be developed.
+
+### The addition that the project bring to the software.
+A new set of topology rules for vector datasets validation and fixing is implemented, which improve and expand the existing before.
 
 ### Deliverables.
 A new set of topology rules for vector datasets validation/fixing, that will improve and expand the existing one:
@@ -83,22 +86,22 @@ Each implemented function will include relevant documentation and tests.
 - [x] Define all the required, all the corresponding Classes and Objects.
 - [x] Define the interactions.
 - [x] **Topological rule:** [**Must be coincident with.**](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Must-be-coincident-with)
-- [x] Weekly reports.
+- [x] Weekly report.
 
 #### Week 2 (June 3rd - June 9th)
-      - Topological rule: Must be coincident with.
+      - Topological rule: Must be coincident with. Integrate topological rule with the topology framework.
       - Test and debug the developed code. 
-      - Weekly reports.
+      - Weekly report.
 #### Week 3 (June 10th - June 16th)
       - Topological rule: Must be disjoint.
       - Test and debug the developed code. 
       - Test and document existing code more thoroughly.
-      - Weekly reports.   
+      - Weekly report.   
 #### Week 4 (June 17th - June 23rd)
       - Topological rule: Must be covered by endpoint of.
       - Topological rule: Points must be covered by line.
       - Test and document existing code more thoroughly.
-      - Weekly reports.
+      - Weekly report.
     
 #### June 24th (beginning)- June 28th (deadline).
       - Submit Evaluations.
@@ -109,18 +112,18 @@ Each implemented function will include relevant documentation and tests.
 #### Week 6 (July 1st - July 7th)
       - Topological rule: Must be covered by boundary of.
       - Optimize algorithms.
-      - Weekly reports.(PointMustBeProperlyInsidePolygonRule)
+      - Weekly report.(PointMustBeProperlyInsidePolygonRule)
 #### Week 7 (July 8th - July 14th)
       - Topological rule: - Must not overlap (Must not overlap polygon).
       - Optimize algorithms.
       - Test and debug the developed code.
       - Test and document existing code more thoroughly.
-      - Weekly reports.
+      - Weekly report.
 #### Week 8 (July 15th - July 21st)
       - Topological rule: - Must not have gaps.
       - Test and debug the developed code.
       - Test and document existing code more thoroughly.
-      - Weekly reports.
+      - Weekly report.
 
 #### July 22nd (beginning)- July 26th (deadline).
       - Submit Evaluations.
@@ -130,23 +133,23 @@ Each implemented function will include relevant documentation and tests.
       - Topological rule: Contains point.
       - Topological rule: Contains one point.
       - Test, debug and improve the developed code.
-      - Weekly reports.
+      - Weekly report.
 #### Week 10 (July 29th - August 4th)
       
       - Topological rule: Must not overlap with.    
       - Test, debug and improve the developed code.
       - Generate documentation specially oriented to users without any programming knowledge.    
-      - Weekly reports.
+      - Weekly report.
 
 #### Week 11 (August 5th - August 11th)
       - Topological rule: Must be covered by.
       - Make further changes in the code to improve the functionality.
       - Improve existing documentation.
-      - Weekly reports.    
+      - Weekly report.    
 ####  Week 12 (August 12th - August 18th)  
       - Make further changes in the code to improve the functionality.
       - Improve existing documentation.
-      - Weekly reports.
+      - Weekly report.
 ####  August 19th (beginning)- August 26th (deadline).
       - Submit Final work product and evaluations.
 
