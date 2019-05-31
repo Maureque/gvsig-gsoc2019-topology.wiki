@@ -6,7 +6,7 @@ If the points from the first class are not covered by points from the second cla
    - [x] Approach the problem.
    - [x] Analyze data and classes.
    - [x] Algorithm design to solve the problem.
-   - [ ] Optimize algorithm.
+   - [ ] Optimize algorithm. (In process)
    - [x] Codify.
-   - [ ] Test, debug and refactor. (Will be do in the week 2)
+   - [ ] Test, debug and refactor. (Corresponds to the week 2)
    - [x] Document throughout the whole process. This activity has continuity from the beginning of the development process until the end of it.
