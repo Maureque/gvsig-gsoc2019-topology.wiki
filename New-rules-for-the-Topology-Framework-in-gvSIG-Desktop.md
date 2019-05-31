@@ -45,7 +45,7 @@
 
 ### Deliverables.
 A new set of topology rules for vector datasets validation/fixing, that will improve and expand the existing one:
-* Must be coincident with.
+* [**Must be coincident with.**](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Must-be-coincident-with)
 * Must be disjoint.
 * Must be covered by endpoint of.
 * Points must be covered by line.
@@ -80,10 +80,11 @@ Each implemented function will include relevant documentation and tests.
 ### *Coding Period*.
 * ### First Evaluation Period (May 27th - June 23rd)
 #### Week 1 (May 27th - June 2nd)
-      - Topological rule: Must be coincident with.
-      - Define all the required, all the corresponding Classes and Objects.
-      - Define the interactions with the database.
-      - Weekly reports.
+- [x] Define all the required, all the corresponding Classes and Objects.
+- [x] Define the interactions.
+- [x] **Topological rule:** [**Must be coincident with.**](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Must-be-coincident-with)
+- [x] Weekly reports.
+
 #### Week 2 (June 3rd - June 9th)
       - Topological rule: Must be coincident with.
       - Test and debug the developed code. 
@@ -148,10 +149,6 @@ Each implemented function will include relevant documentation and tests.
       - Weekly reports.
 ####  August 19th (beginning)- August 26th (deadline).
       - Submit Final work product and evaluations.
-
-## Developed Rules
-* ####  Must be coincident with.
-
 
 ## Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
