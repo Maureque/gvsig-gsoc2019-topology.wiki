@@ -20,7 +20,8 @@
       * [Week 9 (July 22nd - July 28th)](#week-9-july-22nd---july-28th)
       * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
       * [Week 11 (August 5th - August 11th)](#week-11-august-5th---august-11th)
-      * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)     
+      * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)  
+* [Developed Rules](#developed-rules)   
 * [Log of Pull Requests](#log-of-pull-requests)
 * [Weekly Reports](#weekly-reports)
 * [References](#references)
@@ -147,6 +148,10 @@ Each implemented function will include relevant documentation and tests.
       - Weekly reports.
 ####  August 19th (beginning)- August 26th (deadline).
       - Submit Final work product and evaluations.
+
+## Developed Rules
+* ####  Must be coincident with.
+
 
 ## Log of Pull Requests
 | Pull Request  |  Description | Date  | Status  |
