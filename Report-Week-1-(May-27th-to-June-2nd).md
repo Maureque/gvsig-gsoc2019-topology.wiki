@@ -30,6 +30,6 @@
   
 ![alt text](https://github.com/Maureque/TopologyRuleMustBeCoincidentWithPoint/blob/master/test/examples/4.jpg "Input Layer")
 
-### Points error layer: 
+### Points error layer (points not coincident with): 
   
 ![alt text](https://github.com/Maureque/TopologyRuleMustBeCoincidentWithPoint/blob/master/test/examples/5.jpg "Input Layer")
