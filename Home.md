@@ -9,3 +9,6 @@ The suggested structure for the review of the documentation is the following:
 * [Topological Rule: Must be coincident with](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Must-be-coincident-with)
   * [Report Week 1 (May 27th to June 2nd)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-1-(May-27th-to-June-2nd))
   * [Report Week 2 (June-3rd-to-June-9th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-2-(June-3rd-to-June-9th))
+
+<style>p{color:red;}</style>
+*foo*
