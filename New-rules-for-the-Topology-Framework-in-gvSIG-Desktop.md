@@ -46,7 +46,7 @@
 ### The addition that the project bring to the software.
 A new set of topology rules for vector datasets validation and fixing is implemented, which improve and expand the existing before.
 
-### Deliverables.
+## Deliverables.
 A new set of topology rules for vector datasets validation/fixing, that will improve and expand the existing one:
 * [**Must be coincident with.**](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Must-be-coincident-with)
 * Must be disjoint.
@@ -63,7 +63,7 @@ A new set of topology rules for vector datasets validation/fixing, that will imp
 
 Each implemented function will include relevant documentation and tests.
 
-### Timeline.
+## Timeline.
 ### *Pre Coding Period*.
 * ### Pre-Bonding Period (March 25th - April 9th)
   - Set up working environment, choose tools to be used in the project and set up repository.
@@ -86,7 +86,7 @@ Each implemented function will include relevant documentation and tests.
 - [x] Define all the required, all the corresponding Classes and Objects.
 - [x] Define the interactions.
 - [x] **Topological rule:** [**Must be coincident with.**](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Must-be-coincident-with)
-- [x] Weekly report.
+- [x]  [Weekly report.](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-1-(May-27th-to-June-2nd) )
 
 #### Week 2 (June 3rd - June 9th)
       - Topological rule: Must be coincident with. Integrate topological rule with the topology framework.
@@ -108,7 +108,8 @@ Each implemented function will include relevant documentation and tests.
 
 * ### Second Evaluation Period (June 24th - July 21st).
 #### Week 5 (June 24th - June 30th)
-      - Topological rule: Must be properly inside polygons 
+      - Topological rule: Must be properly inside polygons.
+      - Weekly report.
 #### Week 6 (July 1st - July 7th)
       - Topological rule: Must be covered by boundary of.
       - Optimize algorithms.
@@ -160,7 +161,8 @@ Each implemented function will include relevant documentation and tests.
 ## Weekly Reports.
 Section for listing the links to the weekly reports.
     
-* [COMMUNITY BONDING PERIOD (May 6th – May 27th).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period)
+* [Community Bondig Period (May 6th – May 27th).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period).
+* [Report Week 1 (May 27th to June 2nd).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-1-(May-27th-to-June-2nd) )
 
 ## References.
 * Google Summer of Code. *Resources*. [online]. Available: https://developers.google.com/open-source/gsoc/videos#ive_been_accepted_what_now
