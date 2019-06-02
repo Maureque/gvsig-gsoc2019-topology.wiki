@@ -1,0 +1,1 @@
+[GSoC 2019 - New rules for the Topology Framework in gvSIG Desktop.](https://wiki.osgeo.org/wiki/New_rules_for_the_Topology_Framework_in_gvSIG_Desktop)
