@@ -27,6 +27,7 @@ If the points from the first class are not covered by points from the second cla
   
 ![alt text](https://github.com/Maureque/TopologyRuleMustBeCoincidentWithPoint/blob/master/test/examples/3.jpg "Input Layer")
 
+### Application the script of the topological rule: Must be coincident with
 ### Overlapping layers: 
   
 ![alt text](https://github.com/Maureque/TopologyRuleMustBeCoincidentWithPoint/blob/master/test/examples/4.jpg "Input Layer")
