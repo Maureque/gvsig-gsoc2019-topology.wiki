@@ -49,7 +49,6 @@ A new set of topology rules for vector datasets validation and fixing is impleme
 ## Deliverables.
 A new set of topology rules for vector datasets validation/fixing, that will improve and expand the existing one:
 * [**Must be coincident with.**](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Must-be-coincident-with)
-* Must be disjoint.
 * Must be covered by endpoint of.
 * Points must be covered by line.
 * Must be properly inside polygons (PointMustBeProperlyInsidePolygonRule)
@@ -93,7 +92,7 @@ Each implemented function will include relevant documentation and tests.
       - Test and debug the developed code. 
       - Weekly report.
 #### Week 3 (June 10th - June 16th)
-      - Topological rule: Must be disjoint.
+      - Topological rule: Must be covered by endpoint of.
       - Test and debug the developed code. 
       - Test and document existing code more thoroughly.
       - Weekly report.   
