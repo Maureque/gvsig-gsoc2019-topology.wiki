@@ -164,6 +164,7 @@ Section for listing the links to the weekly reports.
 * [Report Week 1 (May 27th to June 2nd).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-1-(May-27th-to-June-2nd) )
 
 ## References.
+* Colombana, Carlos. 5th gvSIG Uruguay Conference. Material of the lecture and workshop "Scripting: Exprimiendo / Extendiendo gvSIG", 2018. [online]. Available: [Scripting: Exprimiendo / Extendiendo gvSIG.](http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?)
 * Google Summer of Code. *Resources*. [online]. Available: https://developers.google.com/open-source/gsoc/videos#ive_been_accepted_what_now
 * gvSIG Association. *Documentación de Scripting en gvSIG 2.4*. [online]. Available: [Documentación de Scripting en gvSIG 2.4.](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
 * gvSIG Association. Carrera, Mario. *gvsig desktop scripting GeometriesTo2D*. [online]. Available: [Geometries to 2D.](https://github.com/gvSIGAssociation/gvsig-desktop-scripting-GeometriesTo2D/blob/1a72ccb9ac00fb749217608bf29fdc26503cdc0c/geometriesTo2D.py)
