@@ -165,12 +165,18 @@ Section for listing the links to the weekly reports.
 
 ## References.
 * Google Summer of Code. *Resources*. [online]. Available: https://developers.google.com/open-source/gsoc/videos#ive_been_accepted_what_now
-* gvSIG Association. *Documentación de Scripting en gvSIG 2.4*. [online]. Available: http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html
-* gvSIG Association. Carrera, Mario. *gvsig desktop scripting GeometriesTo2D*. [online]. Available: https://github.com/gvSIGAssociation/gvsig-desktop-scripting-GeometriesTo2D/blob/1a72ccb9ac00fb749217608bf29fdc26503cdc0c/geometriesTo2D.py
-* gvSIG Association. Martínez, Oscar. *gvsig desktop scripting SetZFromRaster*. [online]. Available: https://github.com/gvSIGAssociation/gvsig-desktop-scripting-SetZFromRaster/blob/f7f4af4803e4c8cf0ded65f771f97a759314e12f/setZFromRaster.py
-* gvSIG blog. *Camino a gvSIG 2.5: Topología*, 2019. [online]. Available: https://blog.gvsig.org/2019/02/12/camino-a-gvsig-2-5-topologia/
-* gvSIG blog. *Towards gvSIG 2.5: Topology*, 2019. [online]. Available: https://blog.gvsig.org/2019/02/12/towards-gvsig-2-5-topology/
-* gvsig projects. [online]. Available: http://devel.gvsig.org/svn/gvsig-projects-pool/org.gvsig.topology/trunk/org.gvsig.topology/org.gvsig.topology.lib/org.gvsig.topology.lib.impl/src/main/java/org/gvsig/topology/rule/
+* gvSIG Association. *Documentación de Scripting en gvSIG 2.4*. [online]. Available: [Documentación de Scripting en gvSIG 2.4.](http://downloads.gvsig.org/download/web/es/build/html/scripting_devel_guide/2.4/index.html)
+* gvSIG Association. Carrera, Mario. *gvsig desktop scripting GeometriesTo2D*. [online]. Available: [Geometries to 2D.](https://github.com/gvSIGAssociation/gvsig-desktop-scripting-GeometriesTo2D/blob/1a72ccb9ac00fb749217608bf29fdc26503cdc0c/geometriesTo2D.py)
+* gvSIG Association. Martínez, Oscar. *gvsig desktop scripting SetZFromRaster*. [online]. Available: [Set Z from raster.](https://github.com/gvSIGAssociation/gvsig-desktop-scripting-SetZFromRaster/blob/f7f4af4803e4c8cf0ded65f771f97a759314e12f/setZFromRaster.py)
+* gvSIG Association. Martínez, Oscar. *Introducción al Módulo de Scripting en gvSIG 2.1.* [online]. Available: [Introducción al Módulo de Scripting en gvSIG 2.1](http://www.gvsig.com/es/divulgacion/ponencias/-/asset_publisher/1TjDtHDHksUT/content/introduction-to-the-scripting-module-in-gvsig-2-1?_101_INSTANCE_1TjDtHDHksUT_redirect=http%3A%2F%2Fwww.gvsig.com%2Fes%2Fdivulgacion%2Fponencias%3Fp_p_id%3D101_INSTANCE_1TjDtHDHksUT%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-1%26p_p_col_count%3D1%26p_r_p_564233524_categoryId%3D25969%26p_r_p_564233524_resetCur%3Dtrue&redirect=http%3A%2F%2Fwww.gvsig.com%2Fes%2Fdivulgacion%2Fponencias%3Fp_p_id%3D101_INSTANCE_1TjDtHDHksUT%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-1%26p_p_col_count%3D1%26p_r_p_564233524_categoryId%3D25969%26p_r_p_564233524_resetCur%3Dtrue)
+* gvSIG Association. Martínez, Oscar. *Topology Rules for gvSIG Desktop: Development guide.* [online]. Available: [Development Guide.](https://docs.google.com/document/d/1th0CVKOr918ltBI9czTJsRKAYSGnY6xpiY1R2415QMU)
+* gvSIG blog. *Camino a gvSIG 2.5: Topología*, 2019. [online]. Available: [Camino a gvSIG 2.5: Topología.](https://blog.gvsig.org/2019/02/12/camino-a-gvsig-2-5-topologia)
+
+* gvsig projects. [online]. Available: [gvSIG Projects - Topological rules.](http://devel.gvsig.org/svn/gvsig-projects-pool/org.gvsig.topology/trunk/org.gvsig.topology/org.gvsig.topology.lib/org.gvsig.topology.lib.impl/src/main/java/org/gvsig/topology/rule)
+
+* Jambrina Gabriel, Solla Viviana. Estudio de algoritmos de localización de Reflectores de Rutas en un Sistema Autónomo de Internet. Facultad de Ingeniería, Universidad de la República, 2016. [online]. Available: https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/19029/1/2524.pdf
+
+* Kovalevsky, Vladimir. Algorithms and Data Structures for Computer Topology. Institute of Computer Graphics, University of Rostock. [online]. Available: http://www.kovalevsky.de/TopAlgShort3.pdf
 
 ## Student Information
 
