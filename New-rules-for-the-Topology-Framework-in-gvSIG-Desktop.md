@@ -160,7 +160,7 @@ Each implemented function will include relevant documentation and tests.
 ## Weekly Reports.
 Section for listing the links to the weekly reports.
     
-* [Community Bondig Period (May 6th – May 27th).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period).
+* [Community Bondig Period (May 6th – May 27th).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period)
 * [Report Week 1 (May 27th to June 2nd).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-1-(May-27th-to-June-2nd) )
 
 ## References.
