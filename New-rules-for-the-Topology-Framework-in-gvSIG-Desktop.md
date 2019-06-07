@@ -88,9 +88,9 @@ Each implemented function will include relevant documentation and tests.
 - [x]  [Weekly report.](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-1-(May-27th-to-June-2nd) )
 
 #### Week 2 (June 3rd - June 9th)
-      - Topological rule: Must be coincident with. Integrate topological rule with the topology framework.
-      - Test and debug the developed code. 
-      - Weekly report.
+- [ ] **Topological rule:** [**Must be coincident with. Integrate topological rule with the topology framework.**](https://github.com/Maureque/TopologyRuleMustBeCoincidentWithPoint)
+- [ ] Test and debug the developed code. 
+- [x] [Weekly report.](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-2-(June-3rd-to-June-9th) )
 #### Week 3 (June 10th - June 16th)
       - Topological rule: Must be covered by endpoint of.
       - Test and debug the developed code. 
