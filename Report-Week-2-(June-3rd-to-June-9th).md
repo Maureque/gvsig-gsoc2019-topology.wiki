@@ -10,7 +10,7 @@
 
 * #### What am I going to achieve for next week?
   For the next week the tasks are:
-    * Between Saturday and Sunday finish the integration with the framework.
+    * Finish the integration with the framework.
     * Make the rule: Must be covered by endpoint of.
     * Test and debug the developed code.
     * Continue documenting the all process.
