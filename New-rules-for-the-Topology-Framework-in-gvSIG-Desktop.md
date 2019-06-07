@@ -22,7 +22,6 @@
       * [Week 10 (July 29th - August 4th)](#week-10-july-29th---august-4th)
       * [Week 11 (August 5th - August 11th)](#week-11-august-5th---august-11th)
       * [Week 12 (August 12th - August 18th)](#week-12-august-12th---august-18th)  
-* [Log of Pull Requests](#log-of-pull-requests)
 * [Weekly Reports](#weekly-reports)
 * [References](#references)
 * [Student Information](#student-information)
@@ -153,15 +152,12 @@ Each implemented function will include relevant documentation and tests.
 ####  August 19th (beginning)- August 26th (deadline).
       - Submit Final work product and evaluations.
 
-## Log of Pull Requests
-| Pull Request  |  Description | Date  | Status  |
-|---|---|---|---|
-
 ## Weekly Reports.
 Section for listing the links to the weekly reports.
     
 * [Community Bondig Period (May 6th – May 27th).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Community-Bonding-Period)
 * [Report Week 1 (May 27th to June 2nd).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-1-(May-27th-to-June-2nd) )
+* [Report Week 2 (June 3rd to June 9th).](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/Report-Week-2-(June-3rd-to-June-9th))
 
 ## References.
 * Colombana, Carlos. *5th gvSIG Uruguay Conference. Material of the lecture and workshop - Scripting: Exprimiendo / Extendiendo gvSIG*, 2018. [online]. Available: [Scripting: Exprimiendo / Extendiendo gvSIG.](http://www.gvsig.com/es/eventos/jornadas-uruguay/2018/comunicaciones/-/asset_publisher/zAf8UO2Aurwr/content/taller-2-scripting-exprimiendo-extendiendo-gvsig?)
