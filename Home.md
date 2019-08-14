@@ -33,12 +33,12 @@ The suggested structure for the review of the documentation is the following:
 
 7. [Topological Rule: Contains point](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7.-Contains-point)
 
-   7a. [Report Week 9 (July 22nd - July 28th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7a.-Report-Week-9-(July-22nd-to-July-28th))
+   7a. [Report Week 9 (July 22nd to July 28th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7a.-Report-Week-9-(July-22nd-to-July-28th))
 
-   7b. [Report Week 10 (July 29th - August 4th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7b.-Report-Week-10-(July-29th-to-August-4th))
+   7b. [Report Week 10 (July 29th to August 4th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7b.-Report-Week-10-(July-29th-to-August-4th))
 
 8. [Final Report](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/8.-Final-Report)
 
-    8a. [Report Week 11 (August 5th - August 11th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/8a.-Report-Week-11-(August-5th-to-August-11th))
+    8a. [Report Week 11 (August 5th to August 11th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/8a.-Report-Week-11-(August-5th-to-August-11th))
 
-    8b. [Report Week 12 (August 12th - August 18th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/8b.-Report-Week-12-(August-12th-to-August-18th))
+    8b. [Report Week 12 (August 12th to August 18th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/8b.-Report-Week-12-(August-12th-to-August-18th))
