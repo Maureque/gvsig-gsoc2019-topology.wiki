@@ -31,7 +31,7 @@ The suggested structure for the review of the documentation is the following:
 
     6b. [Report Week 8 (July 15th to July 21st)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/6b.-Report-Week-8-(July-15th-to-July-21st))
 
-7. [Topological Rule: Contains point](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7.-Contains-point.)
+7. [Topological Rule: Contains point](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7.-Contains-point)
 
    7a. [Report Week 9 (July 22nd - July 28th)](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki/7a.-Report-Week-9-(July-22nd-to-July-28th))
 
