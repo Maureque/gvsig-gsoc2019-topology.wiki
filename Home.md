@@ -1,5 +1,8 @@
 ## Welcome to **Google Summer of Code 2019** (GSoC) with OSGeo and gvSIG Association
       
+### [Página Wiki Habla Hispana](https://github.com/Maureque/2019GSoC_versionHablaHispana/wiki)
+### [Pagina Wiki in Italiano](https://github.com/Maureque/GSoC_2019-Italiano/wiki)
+
 ### Project: **_Create new rules for the Topology Framework in gvSIG Desktop._**
 
 The suggested structure for the review of the documentation is the following:
